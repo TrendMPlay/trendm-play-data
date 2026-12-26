@@ -1,0 +1,22 @@
+# Nayi video publish hote hi FCM notification (poster/title/Watch Now).
+# YE FILE DATA REPO (TrendMPlay/trendm-play-data) me rakhni hai:
+#   .github/workflows/notify-new-video.yml
+#   .github/scripts/notify_new_video.py
+# Secret Rinku khud data repo ke GitHub Secrets me dalega:
+#   FCM_SERVICE_ACCOUNT_JSON  (Firebase service account JSON)
+# Muse admin content nahi padhta — ye automated system hai.
+name: Notify New Video
+on:
+  push:
+    paths: ["list.json"]
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Send FCM topic notification
+        env:
+          FCM_SERVICE_ACCOUNT_JSON: ${{ secrets.FCM_SERVICE_ACCOUNT_JSON }}
+        run: python3 .github/scripts/notify_new_video.py
