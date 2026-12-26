@@ -3,5 +3,6 @@
   "adSeconds": 30,
   "socialSeconds": 30,
   "allAdsOff": true,
-  "ads": []
+  "ads": [],
+  "corsProxy": "https://trendm-play-proxy.rishisain888.workers.dev/?url={url}"
 }
