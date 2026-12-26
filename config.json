@@ -1,7 +1,7 @@
 {
-  "adMode": "har_baar",
+  "adMode": "band",
   "adSeconds": 30,
   "socialSeconds": 30,
-  "allAdsOff": false,
+  "allAdsOff": true,
   "ads": []
 }
