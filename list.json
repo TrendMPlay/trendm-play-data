@@ -1,44 +1,52 @@
 [
   {
-    "id": "v1798269850580",
+    "id": "v1798441343527",
     "rank": 1,
-    "title": "Doomsday",
-    "poster": "https:\/\/raw.githubusercontent.com\/TrendMPlay\/trendm-play-data\/main\/posters\/v1798269850580.jpg",
-    "downloadQualities": {
-      "1080p": "https:\/\/ts.fuckingfast.net\/d\/4j4udlym30zt?v=k9VAsvzyLLK5XWqg0xONnENtSklDcUXH4bSeMSkwOW6j6mMRFSnotOQcvWVWNhcwlI7XnYELDsvOnH5f07OqZnW5RDxnL1ikbePo04qElB83fwi87vJbKa8eiD3YHjNQ9-4foF46IR6yBx3r4BelzZ0KdjS2DdOOlYoiAZpa8M5UZxYlkYZSTZgJNaaCuG-khECnRWRPZgQbyOqP0uXls7sRWdQXwaLiFy_Olxv0kPk-CvzeONNsUXbXROUa2QVhzFOaN0VJgT7u2EU-tpTRn77HxQeTh1REN4-bYsPKpdbbhVbKZDGOZ6Inzb_x_PG66pM"
-    },
-    "playQualities": {
-      "1080p": "https:\/\/ts.fuckingfast.net\/d\/4j4udlym30zt?v=k9VAsvzyLLK5XWqg0xONnENtSklDcUXH4bSeMSkwOW6j6mMRFSnotOQcvWVWNhcwlI7XnYELDsvOnH5f07OqZnW5RDxnL1ikbePo04qElB83fwi87vJbKa8eiD3YHjNQ9-4foF46IR6yBx3r4BelzZ0KdjS2DdOOlYoiAZpa8M5UZxYlkYZSTZgJNaaCuG-khECnRWRPZgQbyOqP0uXls7sRWdQXwaLiFy_Olxv0kPk-CvzeONNsUXbXROUa2QVhzFOaN0VJgT7u2EU-tpTRn77HxQeTh1REN4-bYsPKpdbbhVbKZDGOZ6Inzb_x_PG66pM"
-    },
-    "url": "https:\/\/ts.fuckingfast.net\/d\/4j4udlym30zt?v=k9VAsvzyLLK5XWqg0xONnENtSklDcUXH4bSeMSkwOW6j6mMRFSnotOQcvWVWNhcwlI7XnYELDsvOnH5f07OqZnW5RDxnL1ikbePo04qElB83fwi87vJbKa8eiD3YHjNQ9-4foF46IR6yBx3r4BelzZ0KdjS2DdOOlYoiAZpa8M5UZxYlkYZSTZgJNaaCuG-khECnRWRPZgQbyOqP0uXls7sRWdQXwaLiFy_Olxv0kPk-CvzeONNsUXbXROUa2QVhzFOaN0VJgT7u2EU-tpTRn77HxQeTh1REN4-bYsPKpdbbhVbKZDGOZ6Inzb_x_PG66pM",
-    "publishedAt": 1798269852423,
-    "subtitle": "",
-    "description": "",
-    "keywords": [],
+    "title": "King",
+    "subtitle": "2026 • Hindi • 1080p FHD",
+    "description": "King ek action-thriller hai jisme Shah Rukh Khan ek khatarnak aur rahasyamay kirdar me nazar aate hain. Deepika Padukone aur Suhana Khan ke saath ye film badle, taakat aur underworld ki kahani ko bade paimane par dikhati hai. Siddharth Anand ke nirdeshan me bani ye film Pathaan aur Jawan wali shaili ke fans ke liye khaas hai.",
+    "keywords": [
+      "king",
+      "king 2026",
+      "king full movie",
+      "shah rukh khan",
+      "srk",
+      "deepika padukone",
+      "suhana khan",
+      "siddharth anand",
+      "action",
+      "thriller",
+      "hindi movie",
+      "bollywood",
+      "king hindi",
+      "kng",
+      "kingg"
+    ],
+    "poster": "https://raw.githubusercontent.com/TrendMPlay/trendm-play-data/main/posters/v1798441343527.jpg",
     "languageTag": "Hindi",
     "sections": [
-      "trending"
-    ]
-  },
-  {
-    "id": "v1798262863748",
-    "rank": 2,
-    "title": "avengers",
-    "poster": "https:\/\/raw.githubusercontent.com\/TrendMPlay\/trendm-play-data\/main\/posters\/v1798262863748.jpg",
+      "trending",
+      "new",
+      "top"
+    ],
+    "genre": "Action | Thriller",
+    "stars": "Shah Rukh Khan, Deepika Padukone, Suhana Khan",
+    "director": "Siddharth Anand",
+    "screenshots": [
+      "https://raw.githubusercontent.com/TrendMPlay/trendm-play-data/main/posters/v1798441343527-shot1.jpg",
+      "https://raw.githubusercontent.com/TrendMPlay/trendm-play-data/main/posters/v1798441343527-shot2.jpg",
+      "https://raw.githubusercontent.com/TrendMPlay/trendm-play-data/main/posters/v1798441343527-shot3.jpg",
+      "https://raw.githubusercontent.com/TrendMPlay/trendm-play-data/main/posters/v1798441343527-shot4.jpg",
+      "https://raw.githubusercontent.com/TrendMPlay/trendm-play-data/main/posters/v1798441343527-shot5.jpg",
+      "https://raw.githubusercontent.com/TrendMPlay/trendm-play-data/main/posters/v1798441343527-shot6.jpg"
+    ],
     "downloadQualities": {
-      "720p": "https:\/\/ts.fuckingfast.net\/d\/ljuuljsgiftr?v=xiMJvRb7JaXq0CVFV6CsT3ss3u9_Dd_Tw2AVMdppvAMfkL9RwQnIKT0OwUKvVbmFq-l92ApiHHPoXMuo_7ntsXwfoZf_K_QXSEfgm52SRngv5WDrPrmkOaReSdGRhnYD-N2xda00tPHcaf61lA7Ie132j-W2os7EoECDFKjdBgejR-NgZJdtXM_RoiHY4BpOfQVEYNrYDciAR0vEUf-IO43NEVuE7qG8Jxx8O3bhRr3lGnZCoEF_yJbYDqN-WrCTAHyzlGk7CtgQTOud-GmKkaDjnbm2cAgihUWzdGRTCotqOFnh1UI42Q2qItdruA"
+      "1080p": "https://ts.fuckingfast.net/d/sbw5sywezh11?v=SNnDHKWZ-by9G7eLpsvUwWdhBbnNThDbAYvpdHK4s4m_MejvA41nkHj1P1uyIjp9FJYNPGz4QSf6fKse-8SI4JXU8OCmGlPzmZV1us3Rck7kuCc7zNfyQrv82-9a9-MaIOJl_gFBIU9j2NDBpccD3nY2B19qRokz2yY_6dA7crlMm2PimoBEE5Cb-IcunQvjs-xloUbJtyrnlPCr_2GfP5a1Bze16m2r925zTJYEnO1rBenFCuNcvfACbmjjnJLnVuP_H7K6ft5hiB-hAwEQQ2MgBW9CfibHj_tYivQ9YNSQtSyXoeArPdfalfSh0VM4LxwPeF_qQbIWiooX"
     },
     "playQualities": {
-      "480p": "https:\/\/ts.fuckingfast.net\/d\/ljuuljsgiftr?v=xiMJvRb7JaXq0CVFV6CsT3ss3u9_Dd_Tw2AVMdppvAMfkL9RwQnIKT0OwUKvVbmFq-l92ApiHHPoXMuo_7ntsXwfoZf_K_QXSEfgm52SRngv5WDrPrmkOaReSdGRhnYD-N2xda00tPHcaf61lA7Ie132j-W2os7EoECDFKjdBgejR-NgZJdtXM_RoiHY4BpOfQVEYNrYDciAR0vEUf-IO43NEVuE7qG8Jxx8O3bhRr3lGnZCoEF_yJbYDqN-WrCTAHyzlGk7CtgQTOud-GmKkaDjnbm2cAgihUWzdGRTCotqOFnh1UI42Q2qItdruA"
+      "1080p": "https://ts.fuckingfast.net/d/sbw5sywezh11?v=SNnDHKWZ-by9G7eLpsvUwWdhBbnNThDbAYvpdHK4s4m_MejvA41nkHj1P1uyIjp9FJYNPGz4QSf6fKse-8SI4JXU8OCmGlPzmZV1us3Rck7kuCc7zNfyQrv82-9a9-MaIOJl_gFBIU9j2NDBpccD3nY2B19qRokz2yY_6dA7crlMm2PimoBEE5Cb-IcunQvjs-xloUbJtyrnlPCr_2GfP5a1Bze16m2r925zTJYEnO1rBenFCuNcvfACbmjjnJLnVuP_H7K6ft5hiB-hAwEQQ2MgBW9CfibHj_tYivQ9YNSQtSyXoeArPdfalfSh0VM4LxwPeF_qQbIWiooX"
     },
-    "url": "https:\/\/ts.fuckingfast.net\/d\/ljuuljsgiftr?v=xiMJvRb7JaXq0CVFV6CsT3ss3u9_Dd_Tw2AVMdppvAMfkL9RwQnIKT0OwUKvVbmFq-l92ApiHHPoXMuo_7ntsXwfoZf_K_QXSEfgm52SRngv5WDrPrmkOaReSdGRhnYD-N2xda00tPHcaf61lA7Ie132j-W2os7EoECDFKjdBgejR-NgZJdtXM_RoiHY4BpOfQVEYNrYDciAR0vEUf-IO43NEVuE7qG8Jxx8O3bhRr3lGnZCoEF_yJbYDqN-WrCTAHyzlGk7CtgQTOud-GmKkaDjnbm2cAgihUWzdGRTCotqOFnh1UI42Q2qItdruA",
-    "publishedAt": 1798262865577,
-    "subtitle": "",
-    "description": "",
-    "keywords": [],
-    "languageTag": "Hindi",
-    "sections": [
-      "trending"
-    ]
+    "url": "https://ts.fuckingfast.net/d/sbw5sywezh11?v=SNnDHKWZ-by9G7eLpsvUwWdhBbnNThDbAYvpdHK4s4m_MejvA41nkHj1P1uyIjp9FJYNPGz4QSf6fKse-8SI4JXU8OCmGlPzmZV1us3Rck7kuCc7zNfyQrv82-9a9-MaIOJl_gFBIU9j2NDBpccD3nY2B19qRokz2yY_6dA7crlMm2PimoBEE5Cb-IcunQvjs-xloUbJtyrnlPCr_2GfP5a1Bze16m2r925zTJYEnO1rBenFCuNcvfACbmjjnJLnVuP_H7K6ft5hiB-hAwEQQ2MgBW9CfibHj_tYivQ9YNSQtSyXoeArPdfalfSh0VM4LxwPeF_qQbIWiooX",
+    "publishedAt": 1798441357106
   }
 ]
